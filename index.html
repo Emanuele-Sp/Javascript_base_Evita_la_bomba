@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Clicca ma...evita la bomba</title>
+        <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">        
+        <link rel="stylesheet" href="css/stile.css">
+        <script src="js/script.js" defer></script>
+    </head>
+    <body>
+        <h1>Clicca ma...evita la bomba</h1>    
+
+        <div id="scelta_campo">
+            <h2>Scegli il campo da gioco</h2>
+
+            <span>Campo 4x4</span>
+            <span>Campo 5x5</span>
+            <span>Campo 6x6</span>
+            
+            <div id="campo1" class="campo"><img src="immagini/campo_minato_4x4.jpg" alt="Campo minato 4x4"></div>
+            <div id="campo2" class="campo"><img src="immagini/campo_minato_5x5.jpg" alt="Campo minato 5x5"></div>
+            <div id="campo3" class="campo"><img src="immagini/campo_minato_6x6.jpg" alt="Campo minato 6x6"></div>
+
+        </div>
+
+        <div id="gioco">
+            
+            <ul></ul>
+
+            <span></span>
+        </div>
+
+        <div id="fine">
+            <h2>Hai trovato la bomba!</h2>
+            <p>Dopo <span></span> click</p>
+            <button id="new">Fai una nuova partita</button>
+            <button id="new_game">Scegli un altro campo</button>
+        </div>
+
+    </body>
+</html>

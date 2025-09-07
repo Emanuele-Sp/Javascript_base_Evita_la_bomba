@@ -1,0 +1,149 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Audiowide', cursive;
+}
+
+body{
+    width: 1200px;
+    margin:0 auto;
+    text-align: center;
+    font-size: 1.5em;
+    background: url(https://cleaver.cue.rsi.ch/public/incoming/2393167-les54v-2a4f1e97-193e-4f0f-b7b0-babf7ad14a62.jpg/alternates/r16x9/2393167-les54v-2a4f1e97-193e-4f0f-b7b0-babf7ad14a62.jpg) no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#gioco{
+    margin: 30px auto;
+    max-width: 440px;    
+    position: relative;
+    display: none;
+    
+}
+
+#gioco .bloccaGioco{
+    /*questa classe la aggiungo allo span che copre il tavolo da gioco*/
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top:0;
+    left:0;
+    z-index: 1;
+}
+
+#scelta_campo{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#scelta_campo span{
+    width: 33%;
+    font-size: 1em;
+}
+
+#scelta_campo h2{
+    width: 100%;
+}
+
+#scelta_campo .campo{
+    width: 33%;
+}
+
+#scelta_campo .campo:hover{
+    box-shadow: 30px 30px 30px #ffffff;
+}
+
+#scelta_campo .campo img{    
+    width: 90%;
+}
+
+#gioco ul{
+    overflow: auto;
+    padding:0;
+    list-style: none;
+    margin: 0;
+}
+
+
+#gioco .dim16{
+    width: 100px;
+    height: 100px;
+    margin: 5px;
+    border: solid 1px #aaa;
+    float: left;
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center center;  
+    cursor: pointer;
+    background-color: #eee;
+    transition: .2s;   
+}
+
+#gioco .dim25{
+    width: 78px;
+    height: 78px;
+    margin: 5px;
+    border: solid 1px #aaa;
+    float: left;
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center center;  
+    cursor: pointer;
+    background-color: #eee;
+    transition: .2s;   
+    background-size: 85%;
+}
+
+#gioco .dim36{
+    width: 63px;
+    height: 63px;
+    margin: 5px;
+    border: solid 1px #aaa;
+    float: left;
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center center;  
+    cursor: pointer;
+    background-color: #eee;
+    transition: .2s;   
+    background-size: 85%;
+}
+
+#gioco li:hover{
+    background-color: #fff;
+}
+
+
+#fine{
+    display: none;
+}
+
+#fine h2{
+    color: #fff;
+}
+
+#fine p{
+    font-size: 1.2em;
+    color: #fff;
+}
+
+#fine p span{
+    color:#fb6975
+}
+
+#fine button{
+    font-size: 0.85em;
+    background-color: #fb6975;
+    color:#fff;
+    border:solid 2px #666;
+    border-radius:4px;
+    padding:8px 20px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+#fine button:hover{
+    background-color: #ff4454;
+    border-color: #333;
+}
